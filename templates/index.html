@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>
+Offer Funnel Metrics Dashboard
+</title>
+
+<link rel="stylesheet"
+href="/static/style.css">
+
+
+</head>
+
+
+<body>
+
+
+<h1>
+Offer Funnel Metrics Dashboard
+</h1>
+
+
+<div class="container">
+
+
+<h2>
+Funnel Metrics
+</h2>
+
+
+{% for key,value in funnel.items() %}
+
+<div class="card">
+
+<h3>{{key}}</h3>
+
+<p>
+{{value}}
+</p>
+
+</div>
+
+{% endfor %}
+
+
+
+<h2>
+Conversion Rates
+</h2>
+
+
+{% for key,value in conversion.items() %}
+
+<div class="card">
+
+<h3>{{key}}</h3>
+
+<p>
+{{value}} %
+</p>
+
+</div>
+
+{% endfor %}
+
+
+
+</div>
+
+
+</body>
+
+</html> 

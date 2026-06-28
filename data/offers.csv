@@ -1,0 +1,11 @@
+candidate_id,offer_generated,offer_sent,offer_viewed,esign_completed
+1,Yes,Yes,Yes,Yes
+2,Yes,Yes,Yes,No
+3,Yes,Yes,No,No
+4,Yes,No,No,No
+5,No,No,No,No
+6,Yes,Yes,Yes,Yes
+7,Yes,Yes,No,No
+8,No,No,No,No
+9,Yes,Yes,Yes,Yes
+10,Yes,No,No,No 
